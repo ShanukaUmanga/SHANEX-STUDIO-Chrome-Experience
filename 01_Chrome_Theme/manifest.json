@@ -1,0 +1,93 @@
+{
+  "manifest_version": 2,
+  "name": "SHANEX STUDIO \u2014 Champagne Developer",
+  "version": "5.0.0",
+  "description": "A refined charcoal and metallic-gold Chrome theme for SHANEX STUDIO.",
+  "theme": {
+    "colors": {
+      "frame": [
+        218,
+        185,
+        121
+      ],
+      "frame_inactive": [
+        196,
+        169,
+        119
+      ],
+      "frame_incognito": [
+        8,
+        8,
+        9
+      ],
+      "frame_incognito_inactive": [
+        16,
+        15,
+        15
+      ],
+      "toolbar": [
+        238,
+        220,
+        183
+      ],
+      "tab_text": [
+        35,
+        29,
+        20
+      ],
+      "tab_background_text": [
+        65,
+        53,
+        35
+      ],
+      "bookmark_text": [
+        42,
+        34,
+        22
+      ],
+      "ntp_background": [
+        8,
+        9,
+        11
+      ],
+      "ntp_text": [
+        245,
+        241,
+        232
+      ],
+      "ntp_link": [
+        230,
+        185,
+        92
+      ],
+      "ntp_header": [
+        24,
+        22,
+        18
+      ],
+      "button_background": [
+        214,
+        177,
+        105
+      ]
+    },
+    "tints": {
+      "buttons": [
+        0.12,
+        0.08,
+        0.02
+      ],
+      "frame": [
+        0.12,
+        0.08,
+        0.02
+      ]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  },
+  "author": "Shanuka Umanga | SHANEX STUDIO",
+  "homepage_url": "https://shanukaumanga.pages.dev/"
+}

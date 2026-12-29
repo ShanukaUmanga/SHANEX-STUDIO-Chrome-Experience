@@ -1,0 +1,80 @@
+<!-- SHANEX STUDIO — Original project by Shanuka Umanga | https://shanukaumanga.pages.dev/ | MIT License. Retain attribution in redistributed source copies. -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090b"><title>SHANEX STUDIO | Developer Edition</title>
+<link rel="icon" type="image/png" href="icons/icon32.png"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wallpaper"></div><div class="shade"></div>
+<div class="gold-orbit orbit-one"></div><div class="gold-orbit orbit-two"></div>
+<div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+<div class="ambient-grid"></div>
+
+<header class="topbar">
+  <a class="brand-chip" href="https://shanukaumanga.pages.dev/" target="_blank" rel="noreferrer">
+    <span class="brand-mark"><img src="assets/shanex-logo.png" alt=""></span>
+    <span><strong>SHΛNΞX</strong><small>STUDIO / DEVELOPER</small></span>
+  </a>
+  <div class="top-status"><span class="status-dot"></span> SYSTEM ONLINE <b id="liveClock">--:--:--</b></div>
+  <div class="top-links">
+    <a href="https://mail.google.com/">Gmail</a><a href="https://images.google.com/">Images</a>
+    <a class="apps-grid" href="https://www.google.com/intl/en/about/products/" aria-label="Google apps"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></a>
+    <a class="profile-link" href="https://myaccount.google.com/" title="Google Account"><img src="assets/shanex-profile.jpg" alt="Profile"><span class="profile-ring"></span></a>
+  </div>
+</header>
+
+<main class="main">
+  <div class="eyebrow"><span></span> PERSONAL WORKSPACE <span class="eyebrow-line"></span><span class="live-tag">LIVE</span></div>
+  <div class="google-wordmark">Google<span class="wordmark-dot">.</span></div>
+  <form class="search-box" action="https://www.google.com/search" method="GET">
+    <span class="search-symbol"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg></span>
+    <input name="q" type="search" placeholder="Search anything or enter a URL..." autocomplete="off" aria-label="Search Google">
+    <kbd>↵</kbd><button type="submit" aria-label="Search"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></button>
+  </form>
+
+  <div class="action-row">
+    <a class="action-pill" href="https://images.google.com/"><span class="action-icon image-action"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m4 17 5-5 3 3 3-4 5 6"/></svg></span><span>Create images</span><i class="action-arrow">↗</i></a>
+    <a class="action-pill" href="https://drive.google.com/"><span class="action-icon drive-action"><svg viewBox="0 0 24 24"><path d="M9 3h6l7 13h-6L9 3Z"/><path d="M9 3 2 16l3 5 7-13"/><path d="M5 21h14l3-5H8"/></svg></span><span>Drive</span><i class="action-arrow">↗</i></a>
+    <a class="action-pill" href="https://translate.google.com/"><span class="action-icon translate-action"><svg viewBox="0 0 24 24"><path d="M3 5h12M9 3v2m4 0c-.5 5-4 9-9 11m2-7c1.5 2.5 4 4.5 7 5.5M14 20l4-10 4 10m-6.5-3h5"/></svg></span><span>Translate</span><i class="action-arrow">↗</i></a>
+  </div>
+
+  <section class="shortcut-section">
+    <div class="section-heading"><span>QUICK ACCESS</span><span class="section-line"></span><button id="manageBtn" class="manage-btn">＋ CUSTOMIZE</button></div>
+    <div class="shortcuts" id="shortcuts">
+      <a class="shortcut" href="https://www.canva.com/" data-name="Canva" data-icon="canva"><span class="shortcut-icon canva"><b>C</b><i></i></span><span class="shortcut-label">Canva</span></a>
+      <a class="shortcut" href="https://web.whatsapp.com/" data-name="WhatsApp" data-icon="whatsapp"><span class="shortcut-icon whatsapp"><svg viewBox="0 0 24 24"><path d="M20 11.7a8 8 0 0 1-11.8 7L4 20l1.3-4A8 8 0 1 1 20 11.7Z"/><path d="M9 8.5c.5 2.7 2.2 4.2 4.9 5l1.2-1.1 2 1c-.2 1.6-1.5 2.4-3 2.2-3.6-.6-6.6-3.5-7.1-7.1-.2-1.4.7-2.7 2.2-2.9l1 2Z"/></svg></span><span class="shortcut-label">WhatsApp</span></a>
+      <a class="shortcut" href="https://translate.google.com/" data-name="Translate" data-icon="translate"><span class="shortcut-icon translate"><b>文</b><i></i></span><span class="shortcut-label">Translate</span></a>
+      <a class="shortcut" href="https://www.youtube.com/" data-name="YouTube" data-icon="youtube"><span class="shortcut-icon youtube"><svg viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4"/><path d="m10 9 5 3-5 3Z"/></svg></span><span class="shortcut-label">YouTube</span></a>
+      <a class="shortcut" href="https://web.telegram.org/" data-name="Telegram" data-icon="telegram"><span class="shortcut-icon telegram"><svg viewBox="0 0 24 24"><path d="m3 11 18-7-4 17-5-6-4 3 1-6Z"/><path d="m9 12 12-8"/></svg></span><span class="shortcut-label">Telegram</span></a>
+      <a class="shortcut" href="https://gemini.google.com/" data-name="Gemini" data-icon="gemini"><span class="shortcut-icon gemini"><b>✦</b><i></i></span><span class="shortcut-label">Gemini</span></a>
+      <a class="shortcut" href="https://github.com/" data-name="GitHub" data-icon="github"><span class="shortcut-icon github"><svg viewBox="0 0 24 24"><path d="M8 19c-4 1-4-2-6-2m12 4v-3.2c0-1 .1-1.6-.5-2.2 3.3-.4 6.8-1.6 6.8-7.2 0-1.6-.6-2.8-1.6-3.8.2-.5.7-2-.2-3.8 0 0-1.3-.4-4.2 1.6a14 14 0 0 0-7.6 0C4 1.4 2.7 1.8 2.7 1.8c-.9 1.8-.4 3.3-.2 3.8A5.5 5.5 0 0 0 1 9.4c0 5.6 3.5 6.8 6.8 7.2"/></svg></span><span class="shortcut-label">GitHub</span></a>
+      <a class="shortcut" href="https://chatgpt.com/" data-name="ChatGPT" data-icon="chatgpt"><span class="shortcut-icon chatgpt"><b>✳</b><i></i></span><span class="shortcut-label">ChatGPT</span></a>
+    </div>
+  </section>
+
+  <section class="profile-panel">
+    <div class="profile-photo-wrap"><img src="assets/shanex-profile.jpg" alt="Shanuka Umanga"></div>
+    <div class="profile-copy"><div class="profile-kicker">DEVELOPER PROFILE <span>● AVAILABLE</span></div><h2>Shanuka Umanga</h2><p class="type-line"><span id="typedBio"></span><span class="cursor">|</span></p><div class="profile-tags"><span>WEB DESIGN</span><span>CREATIVE DESIGN</span><span>TECHNOLOGY</span></div></div>
+    <a class="profile-visit" href="https://shanukaumanga.pages.dev/" target="_blank" rel="noreferrer">VIEW PORTFOLIO <b>↗</b></a>
+  </section>
+</main>
+
+<footer class="footer"><span>CRAFTED WITH PURPOSE</span><i></i><span>SHANEX STUDIO</span><i></i><span id="todayDate">--</span><button id="settingsBtn" title="Workspace settings">⚙</button></footer>
+
+<div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+  <div class="modal">
+    <div class="modal-head"><div><small>WORKSPACE SETTINGS</small><h3>Customize your space</h3></div><button id="closeModal" class="close-modal">×</button></div>
+    <div class="modal-tabs"><button class="modal-tab active" data-tab="add">ADD SHORTCUT</button><button class="modal-tab" data-tab="list">MANAGE LINKS</button></div>
+    <div id="addPane" class="modal-pane">
+      <label>Website name<input id="shortcutName" maxlength="22" placeholder="e.g. My Dashboard"></label>
+      <label>Website URL<input id="shortcutUrl" type="url" placeholder="https://example.com"></label>
+      <button id="addShortcut" class="gold-button">＋ ADD TO QUICK ACCESS</button>
+      <p class="modal-hint">Your custom links are saved locally in this browser.</p>
+    </div>
+    <div id="listPane" class="modal-pane hidden"><div id="customList"></div></div>
+  </div>
+</div>
+<script src="newtab.js"></script>
+</body></html>
